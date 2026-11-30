@@ -3,6 +3,67 @@
   "note": "Teardowns from tipofthebanana.com/sitemap.xml plus original standalone @TipOfTheBanana X notes from Sep 5, 2026 through Nov 14, 2026 (America/New_York). Replies, reposts, pure promos, and chit-chat were left out. Findings are taken from public post text. Official site tags used only when clearly applicable; otherwise tags may be blank.",
   "entries": [
     {
+      "id": "x-2127026793442132454",
+      "type": "x-note",
+      "title": "Trader Joe's Joe-Joe's came from the same cookie company as Annie's Bunny Grahams",
+      "date": "2026-11-29",
+      "product": "Joe-Joe's cookies",
+      "brand": "Trader Joe's",
+      "finding": "A July 2023 recall by Commercial Bakeries in Toronto covered Trader Joe's Joe-Joe's and Annie's gluten free Bunny Grahams, among 8 products.",
+      "tags": [
+        "Labels & Regulation"
+      ],
+      "ingredients": [],
+      "claims": [],
+      "url": "https://x.com/TipOfTheBanana/status/2127026793442132454"
+    },
+    {
+      "id": "x-2127093231112671291",
+      "type": "x-note",
+      "title": "Hard pretzels get their brown crust from a hot alkaline bath",
+      "date": "2026-11-29",
+      "product": "hard pretzels",
+      "brand": "",
+      "finding": "Hard pretzels go through a hot alkaline bath, traditionally lye, before baking, which gives the brown, shiny crust; some bakeries use milder baking soda.",
+      "tags": [
+        "Process"
+      ],
+      "ingredients": [],
+      "claims": [],
+      "url": "https://x.com/TipOfTheBanana/status/2127093231112671291"
+    },
+    {
+      "id": "x-2127183827722461409",
+      "type": "x-note",
+      "title": "Triscuit is shredded wheat pressed into a cracker",
+      "date": "2026-11-29",
+      "product": "Triscuit crackers",
+      "brand": "Triscuit",
+      "finding": "Original Triscuit has 3 ingredients (whole grain wheat, canola oil, sea salt) and is shredded wheat pressed into a cracker, patented by Henry Perky in 1902.",
+      "tags": [
+        "Process",
+        "Produce & Grain"
+      ],
+      "ingredients": [],
+      "claims": [],
+      "url": "https://x.com/TipOfTheBanana/status/2127183827722461409"
+    },
+    {
+      "id": "td-who-makes-trader-joes-food-recall-records",
+      "type": "teardown",
+      "title": "Trader Joe's doesn't name the companies that make its food. The recall notices do.",
+      "date": "2026-11-29",
+      "product": "Trader Joe's private label",
+      "brand": "Trader Joe's",
+      "finding": "More than 80% of Trader Joe's products carry its name, and federal recall records name more than 75 companies behind them, some making national brands in the same plants.",
+      "tags": [
+        "Labels & Regulation"
+      ],
+      "ingredients": [],
+      "claims": [],
+      "url": "https://tipofthebanana.com/p/who-makes-trader-joes-food-recall-records"
+    },
+    {
       "id": "x-2126660608275976354",
       "type": "x-note",
       "title": "American bacon is belly, British back bacon is loin",
