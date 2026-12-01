@@ -3,6 +3,52 @@
   "note": "Teardowns from tipofthebanana.com/sitemap.xml plus original standalone @TipOfTheBanana X notes from Sep 5, 2026 through Nov 14, 2026 (America/New_York). Replies, reposts, pure promos, and chit-chat were left out. Findings are taken from public post text. Official site tags used only when clearly applicable; otherwise tags may be blank.",
   "entries": [
     {
+      "id": "x-2127545964336718249",
+      "type": "x-note",
+      "title": "Walmart owns 3 milk plants that bottle Great Value and Member's Mark milk",
+      "date": "2026-11-30",
+      "product": "Great Value and Member's Mark milk",
+      "brand": "Walmart",
+      "finding": "Walmart's three milk plants (Fort Wayne 2018, Valdosta Dec 2025 at $350 million, Robinson TX April) bottle Great Value and Sam's Club Member's Mark milk for stores in their regions.",
+      "tags": [
+        "Dairy",
+        "Process"
+      ],
+      "ingredients": [],
+      "claims": [],
+      "url": "https://x.com/TipOfTheBanana/status/2127545964336718249"
+    },
+    {
+      "id": "x-2127456877223305307",
+      "type": "x-note",
+      "title": "Nestlé sells the Starbucks coffee in grocery stores",
+      "date": "2026-11-30",
+      "product": "Starbucks packaged coffee and tea",
+      "brand": "Starbucks",
+      "finding": "In 2018 Nestlé paid about $7 billion up front for a perpetual license to market, sell and distribute Starbucks packaged coffee and tea outside its coffeehouses, with Starbucks collecting royalties.",
+      "tags": [
+        "Process"
+      ],
+      "ingredients": [],
+      "claims": [],
+      "url": "https://x.com/TipOfTheBanana/status/2127456877223305307"
+    },
+    {
+      "id": "x-2127388929875914930",
+      "type": "x-note",
+      "title": "Coca-Cola's bottling partners make 85% of its drinks",
+      "date": "2026-11-30",
+      "product": "Coca-Cola bottled drinks",
+      "brand": "Coca-Cola",
+      "finding": "Coca-Cola's bottling partners make 85% of its drinks worldwide by volume for 2025; the company makes concentrate and sells it to them, and runs the other 15% itself.",
+      "tags": [
+        "Process"
+      ],
+      "ingredients": [],
+      "claims": [],
+      "url": "https://x.com/TipOfTheBanana/status/2127388929875914930"
+    },
+    {
       "id": "x-2127026793442132454",
       "type": "x-note",
       "title": "Trader Joe's Joe-Joe's came from the same cookie company as Annie's Bunny Grahams",
