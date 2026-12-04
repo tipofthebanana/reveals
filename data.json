@@ -3,6 +3,54 @@
   "note": "Teardowns from tipofthebanana.com/sitemap.xml plus original standalone @TipOfTheBanana X notes from Sep 5, 2026 through Nov 14, 2026 (America/New_York). Replies, reposts, pure promos, and chit-chat were left out. Findings are taken from public post text. Official site tags used only when clearly applicable; otherwise tags may be blank.",
   "entries": [
     {
+      "id": "x-2128633127753134272",
+      "type": "x-note",
+      "title": "The Dunkin' coffee in your pantry is made by the Folgers company",
+      "date": "2026-12-03",
+      "product": "Dunkin' Original Blend coffee",
+      "brand": "Dunkin'",
+      "finding": "J.M. Smucker makes the grocery-store Dunkin' bags under a license that runs to 2039, from its 3 coffee plants in New Orleans, alongside Folgers and Café Bustelo.",
+      "tags": [
+        "Process"
+      ],
+      "ingredients": [],
+      "claims": [],
+      "url": "https://x.com/TipOfTheBanana/status/2128633127753134272"
+    },
+    {
+      "id": "x-2128544292281188857",
+      "type": "x-note",
+      "title": "Sun-Maid natural raisins are dried in the vineyard on paper trays",
+      "date": "2026-12-03",
+      "product": "raisins",
+      "brand": "Sun-Maid",
+      "finding": "Sun-Maid's natural raisins dry on paper trays between vine rows for 17 to 21 days, finishing at 10 to 14% moisture; the ingredient list is raisins.",
+      "tags": [
+        "Produce & Grain",
+        "Process"
+      ],
+      "ingredients": [
+        "raisins"
+      ],
+      "claims": [],
+      "url": "https://x.com/TipOfTheBanana/status/2128544292281188857"
+    },
+    {
+      "id": "x-2128488491755434124",
+      "type": "x-note",
+      "title": "Japan school lunch must be cooked the day it's served",
+      "date": "2026-12-03",
+      "product": "school lunch",
+      "brand": "Japan school lunch program",
+      "finding": "Japan's national rules ban cooking the day before and aim for service within 2 hours of cooking, while US rules allow pre-fried frozen food and set 3 nutrition targets to Japan's 12.",
+      "tags": [
+        "Labels & Regulation"
+      ],
+      "ingredients": [],
+      "claims": [],
+      "url": "https://x.com/TipOfTheBanana/status/2128488491755434124"
+    },
+    {
       "id": "x-2128317188561899848",
       "type": "x-note",
       "title": "USDA school meals proposed rule: first hard cuts start July 1, 2027",
