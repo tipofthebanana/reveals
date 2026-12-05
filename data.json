@@ -3,6 +3,37 @@
   "note": "Teardowns from tipofthebanana.com/sitemap.xml plus original standalone @TipOfTheBanana X notes from Sep 5, 2026 through Nov 14, 2026 (America/New_York). Replies, reposts, pure promos, and chit-chat were left out. Findings are taken from public post text. Official site tags used only when clearly applicable; otherwise tags may be blank.",
   "entries": [
     {
+      "id": "x-2128995012348424257",
+      "type": "x-note",
+      "title": "Kinder Surprise can't be sold in the US",
+      "date": "2026-12-04",
+      "product": "Kinder Surprise",
+      "brand": "Kinder",
+      "finding": "Federal law treats candy with a nonnutritive object embedded in it as adulterated, so the US gets Kinder Joy, which keeps the toy in a separate compartment.",
+      "tags": [
+        "Labels & Regulation"
+      ],
+      "ingredients": [],
+      "claims": [],
+      "url": "https://x.com/TipOfTheBanana/status/2128995012348424257"
+    },
+    {
+      "id": "x-2128839739201695837",
+      "type": "x-note",
+      "title": "Pop Rocks list carbon dioxide as an ingredient",
+      "date": "2026-12-04",
+      "product": "Pop Rocks",
+      "brand": "Pop Rocks",
+      "finding": "Pop Rocks are made by mixing hot melted sugar with carbon dioxide in a sealed vessel at 400 to 600 psi in the General Foods patent, then cooling it under pressure so the gas stays trapped in tiny bubbles.",
+      "tags": [
+        "Process",
+        "Pantry"
+      ],
+      "ingredients": [],
+      "claims": [],
+      "url": "https://x.com/TipOfTheBanana/status/2128839739201695837"
+    },
+    {
       "id": "x-2128633127753134272",
       "type": "x-note",
       "title": "The Dunkin' coffee in your pantry is made by the Folgers company",
