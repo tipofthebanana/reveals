@@ -134,6 +134,18 @@
       if (embed) document.documentElement.classList.add("is-embed");
     })();
   </script>
+  <!-- GoatCounter: privacy-friendly, cookieless analytics. Dashboard is private. Localhost is ignored by default (allow_local is off).
+       Embedded views (the tipofthebanana.com/glossary iframe) count as /glossary; direct visits to the Pages URL count as /glossary-direct. -->
+  <script>
+    (function () {
+      var embed = (window.self !== window.top) || /(?:^|[?&])embed=1(?:&|$)/.test(location.search);
+      window.goatcounter = {
+        path: embed ? "/glossary" : "/glossary-direct",
+        title: "Ingredient Glossary" + (embed ? "" : " (direct)")
+      };
+    })();
+  </script>
+  <script data-goatcounter="https://tipofthebanana.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </head>
 <body>
   <header class="top">
@@ -7898,6 +7910,32 @@
     }
 
     var qEl, clearBtn, chipsEl, countEl, letterNav, resultsEl, indexView, detailView, fmgOnlyEl;
+
+    // Analytics events (GoatCounter). Never throws, never blocks the UI.
+    function track(path, title) {
+      try {
+        if (window.goatcounter && typeof window.goatcounter.count === "function") {
+          window.goatcounter.count({ path: path, title: title || path, event: true });
+        }
+      } catch (err) {}
+    }
+    function normQuery(q) {
+      return String(q || "").toLowerCase().replace(/\s+/g, " ").trim().slice(0, 60);
+    }
+    var searchTimer = null, lastTrackedQuery = "";
+    function scheduleSearchTrack() {
+      clearTimeout(searchTimer);
+      var q = normQuery(qEl.value);
+      if (q.length < 3 || q === lastTrackedQuery) return;
+      searchTimer = setTimeout(function () {
+        var cur = normQuery(qEl.value);
+        if (cur.length < 3 || cur === lastTrackedQuery) return;
+        lastTrackedQuery = cur;
+        track("glossary-search/" + cur, "Search: " + cur);
+        if (!filtered().length) track("glossary-search-noresults/" + cur, "No results: " + cur);
+      }, 1500);
+    }
+
     var activeCat = "All";
     var fmgOnly = false;
 
@@ -8104,6 +8142,7 @@
         detailView.hidden = false;
         renderDetail(id);
         var ent = byId(id);
+        if (ent) track("glossary-term/" + ent.id, ent.name);
         document.title = (ent ? ent.name : "Glossary") + " | The Food Manufacturing Guy";
         lastPostedHeight = 0;
         // One combined height+scroll to the parent, immediately. A height-only
@@ -8149,6 +8188,7 @@
       qEl.addEventListener("input", function () {
         clearBtn.classList.toggle("show", !!qEl.value);
         renderIndex();
+        scheduleSearchTrack();
       });
       clearBtn.addEventListener("click", function () {
         qEl.value = "";
