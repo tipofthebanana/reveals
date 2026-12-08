@@ -3,6 +3,53 @@
   "note": "Teardowns from tipofthebanana.com/sitemap.xml plus original standalone @TipOfTheBanana X notes from Sep 5, 2026 through Nov 14, 2026 (America/New_York). Replies, reposts, pure promos, and chit-chat were left out. Findings are taken from public post text. Official site tags used only when clearly applicable; otherwise tags may be blank.",
   "entries": [
     {
+      "id": "x-2130081924811198517",
+      "type": "x-note",
+      "title": "Real Brie de Meaux is too young to be sold in the US",
+      "date": "2026-12-07",
+      "product": "Brie de Meaux",
+      "brand": "Rouzaire",
+      "finding": "France's rules for the name require raw cow's milk and allow sale after as little as 4 weeks of ripening, while FDA's soft ripened cheese standard requires unpasteurized cheese to be aged at least 60 days, so Rouzaire makes a pasteurized export version called Fromage de Meaux.",
+      "tags": [
+        "Labels & Regulation",
+        "Dairy"
+      ],
+      "ingredients": [],
+      "claims": [],
+      "url": "https://x.com/TipOfTheBanana/status/2130081924811198517"
+    },
+    {
+      "id": "x-2129993340787790130",
+      "type": "x-note",
+      "title": "The liquid in a chocolate covered cherry was solid when the candy was made",
+      "date": "2026-12-07",
+      "product": "cordial cherries",
+      "brand": "Queen Anne",
+      "finding": "The plant wraps each maraschino cherry in a stiff sugar paste mixed with invertase and coats that; once the shell is sealed, the enzyme splits the table sugar into glucose and fructose, so the center turns to syrup over weeks.",
+      "tags": [
+        "Process",
+        "Pantry"
+      ],
+      "ingredients": [],
+      "claims": [],
+      "url": "https://x.com/TipOfTheBanana/status/2129993340787790130"
+    },
+    {
+      "id": "x-2129900913963774028",
+      "type": "x-note",
+      "title": "The eggs in a Taco Bell breakfast have 8 ingredients, and 2 of them are gums",
+      "date": "2026-12-07",
+      "product": "breakfast eggs",
+      "brand": "Taco Bell",
+      "finding": "Taco Bell's list reads cage-free whole eggs, soybean oil, salt, citric acid, pepper, flavor, xanthan gum and guar gum; the gums keep cooked eggs from weeping while they're held hot, and the citric acid keeps them from turning gray.",
+      "tags": [
+        "Labels & Regulation"
+      ],
+      "ingredients": [],
+      "claims": [],
+      "url": "https://x.com/TipOfTheBanana/status/2129900913963774028"
+    },
+    {
       "id": "td-leprino-mozzarella-pizza-hut-dominos-papa-johns",
       "type": "teardown",
       "title": "Pizza Hut, Domino's and Papa John's are rivals. Their mozzarella has come from the same company.",
