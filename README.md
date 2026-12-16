@@ -27,6 +27,8 @@ python3 add-entry.py \
 4. Open `index.html` and search for the product to confirm it appears.
 5. Publish: re-paste `index.html` into the beehiiv Custom HTML page, or git-push if hosted on a subdomain (Cloudflare Pages / GitHub Pages / Netlify).
 
+**Dollar amounts:** always wrap values in single quotes, or put the entries in a JSON file and run `python3 add-entry.py --from-json new-entries.json`. Inside double quotes the shell expands `$5`, `$9`, `$1` and so on, which silently drops or replaces prices (this corrupted the Dec 13 rib roast teardown, the Dec 13 chestnut note and the Dec 1 See's note). The script now refuses entries that contain shell command text or clear signs of a lost `$`, and warns about bare amounts like "for 5 million".
+
 Use `--type x-note` and an `https://x.com/TipOfTheBanana/status/...` URL for X notes.
 
 ## Local preview

@@ -148,7 +148,7 @@
       "date": "2026-12-13",
       "product": "chestnuts",
       "brand": "",
-      "finding": "The US grows less than 1% of the world's chestnuts, and the University of Florida says imports run more than 0 million a year, mainly from Italy, China and South Korea.",
+      "finding": "The US grows less than 1% of the world's chestnuts, and the University of Florida says imports run more than $20 million a year, mainly from Italy, China and South Korea.",
       "tags": [
         "Produce & Grain"
       ],
@@ -190,11 +190,11 @@
     {
       "id": "td-christmas-rib-roast-wholesale-price-grade",
       "type": "teardown",
-      "title": "Stores are advertising rib roast for  a pound less than packers charge for it",
+      "title": "Stores are advertising rib roast for $5 a pound less than packers charge for it",
       "date": "2026-12-13",
       "product": "rib roast",
       "brand": "",
-      "finding": "USDA counted stores advertising Choice bone-in rib roast at an average .89 a pound while packers sold the Choice bone-in rib at cd /workspace/totb-archive && python3 add-entry.py --type teardown --title \"Stores are advertising rib roast for $5 a pound less than packers charge for it\" --date 2026-12-13 --url https://tipofthebanana.com/p/christmas-rib-roast-wholesale-price-grade --finding \"USDA counted stores advertising Choice bone-in rib roast at an average $9.89 a pound while packers sold the Choice bone-in rib at $15.05 a pound wholesale.\" --product \"rib roast\"  --tags \"Cost-outs\" && python3 add-entry.py --type x-note --title \"Chipotle's new clamshell grill cooks chicken in about 4 minutes, down from 12\" --date 2026-12-13 --url https://x.com/TipOfTheBanana/status/2132308771875516866 --finding \"A second hot plate comes down on top of the chicken so both sides cook at once, and an analyst put a batch at about 4 minutes, down from 12.\" --product \"grilled chicken\" --brand \"Chipotle\" --tags \"Process\" && python3 add-entry.py --type x-note --title \"Pure almond extract usually isn't made from almonds\" --date 2026-12-13 --url https://x.com/TipOfTheBanana/status/2132257761891340292 --finding \"McCormick's lists water, alcohol and oil of bitter almond, which is almost all benzaldehyde, the same compound found in apricot, peach and cherry pits.\" --product \"almond extract\" --brand \"McCormick\" --tags \"Labels & Regulation,Pantry\" && python3 add-entry.py --type x-note --title \"America used to have nearly 4 billion chestnut trees, and now it imports the nuts\" --date 2026-12-13 --url https://x.com/TipOfTheBanana/status/2132168171033665750 --finding \"The US grows less than 1% of the world's chestnuts, and the University of Florida says imports run more than $20 million a year, mainly from Italy, China and South Korea.\" --product \"chestnuts\"  --tags \"Produce & Grain\" && python3 add-entry.py --type x-note --title \"The chemical that keeps your potatoes from sprouting is banned in the EU\" --date 2026-12-13 --url https://x.com/TipOfTheBanana/status/2132100978426134567 --finding \"Chlorpropham, or CIPC, is fogged into potato storage buildings because left alone, potatoes would sprout in 45 to 150 days.\" --product \"potatoes\"  --tags \"Produce & Grain,Process\" && git status --short && python3 -c \"import json;print(len(json.load(open('data.json'))['entries']))\"5.05 a pound wholesale.",
+      "finding": "USDA counted stores advertising Choice bone-in rib roast at an average $9.89 a pound while packers sold the Choice bone-in rib at $15.05 a pound wholesale.",
       "tags": [
         "Cost-outs"
       ],
@@ -760,7 +760,7 @@
       "date": "2026-12-01",
       "product": "See's Candies, Dairy Queen, McLane",
       "brand": "Berkshire Hathaway",
-      "finding": "Berkshire owns See's Candies (bought 1972 for 5 million), Dairy Queen (1998) and McLane (2003 from Walmart) outright, plus 400 million Coca-Cola shares.",
+      "finding": "Berkshire owns See's Candies (bought 1972 for $25 million), Dairy Queen (1998) and McLane (2003 from Walmart) outright, plus 400 million Coca-Cola shares.",
       "tags": [],
       "ingredients": [],
       "claims": [],
