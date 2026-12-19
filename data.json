@@ -3,6 +3,67 @@
   "note": "Teardowns from tipofthebanana.com/sitemap.xml plus original standalone @TipOfTheBanana X notes from Sep 5, 2026 through Nov 14, 2026 (America/New_York). Replies, reposts, pure promos, and chit-chat were left out. Findings are taken from public post text. Official site tags used only when clearly applicable; otherwise tags may be blank.",
   "entries": [
     {
+      "id": "x-2134113237969035403",
+      "type": "x-note",
+      "title": "A chicken has 2 tenderloins, and it's the only cut Raising Cane's sells",
+      "date": "2026-12-18",
+      "product": "chicken tenderloins",
+      "brand": "Raising Cane's",
+      "finding": "Forbes put them at about 6.4 million chicken fingers a day in 2025, which at 2 to a bird is the tenderloins from 3.2 million chickens every day, and the whole country processes about 26 million chickens a day.",
+      "tags": [
+        "Process"
+      ],
+      "ingredients": [],
+      "claims": [],
+      "url": "https://x.com/TipOfTheBanana/status/2134113237969035403"
+    },
+    {
+      "id": "x-2134068946022383674",
+      "type": "x-note",
+      "title": "The white coating on a dry salami is mold, rice flour, or both",
+      "date": "2026-12-18",
+      "product": "dry salami",
+      "brand": "",
+      "finding": "The plant inoculates the casing with Penicillium nalgiovense, the standard starter culture for dry-cured meat, so the right mold covers the surface first and the wild molds don't get a foothold.",
+      "tags": [
+        "Process"
+      ],
+      "ingredients": [],
+      "claims": [],
+      "url": "https://x.com/TipOfTheBanana/status/2134068946022383674"
+    },
+    {
+      "id": "x-2133978601246851438",
+      "type": "x-note",
+      "title": "The gingerbread in a Create-A-Treat house kit has no molasses in it",
+      "date": "2026-12-18",
+      "product": "gingerbread house kit",
+      "brand": "Create-A-Treat",
+      "finding": "The cookie lists bleached flour, sugar, palm shortening, water and invert sugar, with caramel color for the brown, and the kits are made in Canada by Give and Go, which Mondelez bought a majority of in 2020.",
+      "tags": [
+        "Labels & Regulation",
+        "Pantry"
+      ],
+      "ingredients": [],
+      "claims": [],
+      "url": "https://x.com/TipOfTheBanana/status/2133978601246851438"
+    },
+    {
+      "id": "x-2133912414756495481",
+      "type": "x-note",
+      "title": "USDA found antibiotics in 1 of 5 samples from \"no antibiotics\" cattle",
+      "date": "2026-12-18",
+      "product": "beef",
+      "brand": "",
+      "finding": "In 2024 it pulled liver and kidney samples from 196 cattle headed for that market, and about 20% came back with antibiotic residues, while the claim itself is approved from paperwork with no test of the animal required.",
+      "tags": [
+        "Labels & Regulation"
+      ],
+      "ingredients": [],
+      "claims": [],
+      "url": "https://x.com/TipOfTheBanana/status/2133912414756495481"
+    },
+    {
       "id": "x-2133751102038581613",
       "type": "x-note",
       "title": "Tuna gets treated with carbon monoxide to keep it red",
