@@ -3,6 +3,67 @@
   "note": "Teardowns from tipofthebanana.com/sitemap.xml plus original standalone @TipOfTheBanana X notes from Sep 5, 2026 through Nov 14, 2026 (America/New_York). Replies, reposts, pure promos, and chit-chat were left out. Findings are taken from public post text. Official site tags used only when clearly applicable; otherwise tags may be blank.",
   "entries": [
     {
+      "id": "x-2136273773259321517",
+      "type": "x-note",
+      "title": "Arby's roasts its beef in the restaurant, inside a bag",
+      "date": "2026-12-24",
+      "product": "roast beef",
+      "brand": "Arby's",
+      "finding": "The roast arrives sealed in plastic with a basting liquid around it, and Arby's lists 4 ingredients for it, beef, water, salt and sodium phosphates.",
+      "tags": [
+        "Process"
+      ],
+      "ingredients": [],
+      "claims": [],
+      "url": "https://x.com/TipOfTheBanana/status/2136273773259321517"
+    },
+    {
+      "id": "x-2136244028119437671",
+      "type": "x-note",
+      "title": "A stone crab goes back in the water after it's caught",
+      "date": "2026-12-24",
+      "product": "stone crab",
+      "brand": "",
+      "finding": "Florida's fishery takes only the claws, and the crab has to be returned alive.",
+      "tags": [
+        "Process"
+      ],
+      "ingredients": [],
+      "claims": [],
+      "url": "https://x.com/TipOfTheBanana/status/2136244028119437671"
+    },
+    {
+      "id": "x-2136152676673147103",
+      "type": "x-note",
+      "title": "Most of the fresh blueberries the US imports come from Peru",
+      "date": "2026-12-24",
+      "product": "blueberries",
+      "brand": "",
+      "finding": "Last year it was 56% of them, and in 2025 Peru exported 373,000 metric tons, more than any other country.",
+      "tags": [
+        "Produce & Grain",
+        "Labels & Regulation"
+      ],
+      "ingredients": [],
+      "claims": [],
+      "url": "https://x.com/TipOfTheBanana/status/2136152676673147103"
+    },
+    {
+      "id": "x-2136085303123497451",
+      "type": "x-note",
+      "title": "Fortune cookies aren't Chinese, and the world's biggest maker is in Brooklyn",
+      "date": "2026-12-24",
+      "product": "fortune cookies",
+      "brand": "Wonton Food",
+      "finding": "Wonton Food makes more than 4 million a day at plants in New York, Texas and Tennessee, and the cookie came from Japan.",
+      "tags": [
+        "Process"
+      ],
+      "ingredients": [],
+      "claims": [],
+      "url": "https://x.com/TipOfTheBanana/status/2136085303123497451"
+    },
+    {
       "id": "x-2135926435495944344",
       "type": "x-note",
       "title": "A lot of barbecue restaurants cook with gas",
