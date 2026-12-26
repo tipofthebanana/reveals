@@ -3,6 +3,68 @@
   "note": "Teardowns from tipofthebanana.com/sitemap.xml plus original standalone @TipOfTheBanana X notes from Sep 5, 2026 through Nov 14, 2026 (America/New_York). Replies, reposts, pure promos, and chit-chat were left out. Findings are taken from public post text. Official site tags used only when clearly applicable; otherwise tags may be blank.",
   "entries": [
     {
+      "id": "x-2136649952667554281",
+      "type": "x-note",
+      "title": "A Chinese restaurant's wok burner usually puts out 100,000 BTU or more",
+      "date": "2026-12-25",
+      "product": "stir fry",
+      "brand": "",
+      "finding": "The biggest burner on most home gas ranges runs about 15,000 to 22,000. That gap is why stir fry made at home doesn't taste like takeout, even with the same recipe and the same wok.",
+      "tags": [
+        "Process"
+      ],
+      "ingredients": [],
+      "claims": [],
+      "url": "https://x.com/TipOfTheBanana/status/2136649952667554281"
+    },
+    {
+      "id": "x-2136605415559589943",
+      "type": "x-note",
+      "title": "String cheese is just mozzarella that's been stretched",
+      "date": "2026-12-25",
+      "product": "string cheese",
+      "brand": "Baker Cheese",
+      "finding": "Nothing is added to make it peel. The stretching lines the milk proteins up in one direction, like the fibers in a rope, so the strings run the length of the stick.",
+      "tags": [
+        "Dairy",
+        "Process",
+        "Labels & Regulation"
+      ],
+      "ingredients": [],
+      "claims": [],
+      "url": "https://x.com/TipOfTheBanana/status/2136605415559589943"
+    },
+    {
+      "id": "x-2136515568333443277",
+      "type": "x-note",
+      "title": "About 95% of the duck Americans eat is one breed",
+      "date": "2026-12-25",
+      "product": "duck",
+      "brand": "",
+      "finding": "It's the White Pekin, and the American flock traces to 9 birds that landed in New York in 1873.",
+      "tags": [],
+      "ingredients": [],
+      "claims": [],
+      "url": "https://x.com/TipOfTheBanana/status/2136515568333443277"
+    },
+    {
+      "id": "x-2136450136125722963",
+      "type": "x-note",
+      "title": "Nutmeg and mace come off the same fruit",
+      "date": "2026-12-25",
+      "product": "nutmeg and mace",
+      "brand": "",
+      "finding": "Nutmeg is the seed, and mace is the red, lacy web wrapped around it.",
+      "tags": [
+        "Pantry",
+        "Process",
+        "Labels & Regulation"
+      ],
+      "ingredients": [],
+      "claims": [],
+      "url": "https://x.com/TipOfTheBanana/status/2136450136125722963"
+    },
+    {
       "id": "x-2136273773259321517",
       "type": "x-note",
       "title": "Arby's roasts its beef in the restaurant, inside a bag",
