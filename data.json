@@ -3,6 +3,67 @@
   "note": "Teardowns from tipofthebanana.com/sitemap.xml plus original standalone @TipOfTheBanana X notes from Sep 5, 2026 through Nov 14, 2026 (America/New_York). Replies, reposts, pure promos, and chit-chat were left out. Findings are taken from public post text. Official site tags used only when clearly applicable; otherwise tags may be blank.",
   "entries": [
     {
+      "id": "x-2138099253310534018",
+      "type": "x-note",
+      "title": "Steak n Shake's grocery store fries have 13 ingredients",
+      "date": "2026-12-29",
+      "product": "fries",
+      "brand": "Steak n Shake",
+      "finding": "In March the company said the whole line is free of additives, preservatives and chemicals. The first 2 are potatoes and beef tallow, and there's no seed oil on the list.",
+      "tags": [
+        "Process"
+      ],
+      "ingredients": [],
+      "claims": [],
+      "url": "https://x.com/TipOfTheBanana/status/2138099253310534018"
+    },
+    {
+      "id": "x-2138054480512077962",
+      "type": "x-note",
+      "title": "The eel in an unagi roll was caught wild as a baby",
+      "date": "2026-12-29",
+      "product": "eel",
+      "brand": "",
+      "finding": "Eels are almost never bred on farms.",
+      "tags": [
+        "Process"
+      ],
+      "ingredients": [],
+      "claims": [],
+      "url": "https://x.com/TipOfTheBanana/status/2138054480512077962"
+    },
+    {
+      "id": "x-2137966628738650522",
+      "type": "x-note",
+      "title": "A pear doesn't ripen on the tree",
+      "date": "2026-12-29",
+      "product": "pear",
+      "brand": "",
+      "finding": "Growers pick it hard on purpose, and it's held cold before it gets to the store.",
+      "tags": [
+        "Produce & Grain"
+      ],
+      "ingredients": [],
+      "claims": [],
+      "url": "https://x.com/TipOfTheBanana/status/2137966628738650522"
+    },
+    {
+      "id": "x-2137898177970004190",
+      "type": "x-note",
+      "title": "Jalapeños got milder on purpose, and salsa makers are the reason",
+      "date": "2026-12-29",
+      "product": "jalapeños",
+      "brand": "",
+      "finding": "About 60% of the crop goes to processing plants and only about 20% is sold fresh, so the processors decide what gets planted.",
+      "tags": [
+        "Produce & Grain",
+        "Process"
+      ],
+      "ingredients": [],
+      "claims": [],
+      "url": "https://x.com/TipOfTheBanana/status/2137898177970004190"
+    },
+    {
       "id": "x-2137738374874292242",
       "type": "x-note",
       "title": "Panera's soup arrives at the restaurant frozen in a bag",
